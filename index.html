@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dino</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white text-black font-sans">
+
+    <header class="fixed top-0 w-full bg-black/70 text-white z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold">Dino</h1>
+            <nav class="flex gap-4 text-sm uppercase">
+                <a href="#about" class="hover:underline">About</a>
+                <a href="#dinosaurs" class="hover:underline">Dinosaurs</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="about" class="pt-24 pb-32 text-white bg-cover bg-center"
+        style="background-image: url('./images/картинка.jpg')">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4">Discover the world of dinosaurs</h2>
+            <button class="bg-red-700 px-6 py-2 mt-2">Show more</button>
+            <div class="mt-10 flex justify-center gap-4 flex-wrap">
+                <div class="bg-white text-black p-4 w-64 shadow">Dinosaur</div>
+                <div class="bg-white text-black p-4 w-64 shadow">Catosaur</div>
+                <div class="bg-white text-black p-4 w-64 shadow">Penguisaur</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dinosaurs" class="mt-20 max-w-6xl mx-auto px-4 text-center">
+        <h2 class="text-2xl font-bold uppercase mb-6">All Dinosaurs</h2>
+        <div class="flex flex-wrap justify-center gap-6">
+            <img class="w-96 h-80 object-cover rounded" src="./images/Adventures in Photoshop_.jpg" alt="dinosaur" />
+            <img class="w-96 h-80 object-cover rounded" src="./images/завантаження (1).jpg" alt="catosaur" />
+            <img class="w-96 h-80 object-cover rounded" src="./images/Pinguim 🐧.jpg" alt="penguisaur" />
+        </div>
+    </section>
+
+
+    <footer class="mt-20 py-6 bg-gray-100 text-center text-sm text-gray-600">
+        © 2025 Dino
+    </footer>
+
+</body>
+
+</html>
